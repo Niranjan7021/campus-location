@@ -1,0 +1,24 @@
+{
+  "locations": [
+    {"id":"a-entrance","name":"Block A Entrance","building":"Block A","floor":"Ground Floor","room":"Main Entrance","category":"Offices","accessible":true,"keywords":["entrance","block a","entry"]},
+    {"id":"a101","name":"Computer Science Classroom 101","building":"Block A","floor":"1st Floor","room":"A-101","category":"Classrooms","accessible":true,"keywords":["classroom","cse","computer science","room 101"]},
+    {"id":"a102","name":"Programming Lab","building":"Block A","floor":"1st Floor","room":"A-102","category":"Labs","accessible":true,"keywords":["lab","computer lab","programming"]},
+    {"id":"a201","name":"Electronics Lab","building":"Block A","floor":"2nd Floor","room":"A-201","category":"Labs","accessible":false,"keywords":["ece","electronics"]},
+    {"id":"a202","name":"Seminar Hall","building":"Block A","floor":"2nd Floor","room":"A-202","category":"Facilities","accessible":false,"keywords":["seminar","auditorium"]},
+    {"id":"a301","name":"Faculty Room","building":"Block A","floor":"3rd Floor","room":"A-301","category":"Offices","accessible":false,"keywords":["staff","faculty"]},
+    {"id":"b-entrance","name":"Block B Entrance","building":"Block B","floor":"Ground Floor","room":"Main Entrance","category":"Offices","accessible":true,"keywords":["entrance","block b"]},
+    {"id":"b101","name":"Mathematics Classroom","building":"Block B","floor":"1st Floor","room":"B-101","category":"Classrooms","accessible":true,"keywords":["maths","mathematics","classroom"]},
+    {"id":"b102","name":"Physics Lab","building":"Block B","floor":"1st Floor","room":"B-102","category":"Labs","accessible":true,"keywords":["physics","lab"]},
+    {"id":"b201","name":"Chemistry Lab","building":"Block B","floor":"2nd Floor","room":"B-201","category":"Labs","accessible":false,"keywords":["chemistry","lab"]},
+    {"id":"b301","name":"Administration Office","building":"Block B","floor":"3rd Floor","room":"B-301","category":"Offices","accessible":false,"keywords":["admin","office","principal","administration"]},
+    {"id":"library","name":"Central Library","building":"Library Block","floor":"Ground Floor","room":"LIB-01","category":"Library","accessible":true,"keywords":["books","reading","library"]},
+    {"id":"canteen","name":"Campus Canteen","building":"Student Centre","floor":"Ground Floor","room":"SC-01","category":"Canteen","accessible":true,"keywords":["food","canteen","lunch"]},
+    {"id":"restroom","name":"Main Restrooms","building":"Student Centre","floor":"Ground Floor","room":"Near Canteen","category":"Restrooms","accessible":true,"keywords":["toilet","washroom","bathroom"]},
+    {"id":"parking","name":"Visitor Parking","building":"Main Gate","floor":"Ground Level","room":"Parking Area","category":"Facilities","accessible":true,"keywords":["parking","vehicle"]}
+  ],
+  "timetable": {
+    "CSE-B": {"Monday":[["09:00","Discrete Mathematics","A-101"],["10:00","Data Structures Lab","A-102"],["12:00","Engineering Physics","B-101"],["14:00","Professional Communication","A-101"]],"Tuesday":[["09:00","Database Systems","A-101"],["10:00","Computer Networks","A-101"],["12:00","Programming Lab","A-102"],["14:00","Library Hour","LIB-01"]],"Wednesday":[["09:00","Engineering Physics","B-101"],["10:00","Discrete Mathematics","A-101"],["12:00","Database Systems Lab","A-102"],["14:00","Mentor Hour","A-301"]],"Thursday":[["09:00","Computer Networks","A-101"],["10:00","Professional Communication","A-101"],["12:00","Elective","B-101"],["14:00","Sports","Student Centre"]],"Friday":[["09:00","Database Systems","A-101"],["10:00","Discrete Mathematics","A-101"],["12:00","Programming Lab","A-102"],["14:00","Activity Hour","A-202"]]},
+    "CSE-A": {"Monday":[["09:00","Database Systems","A-101"],["10:00","Discrete Mathematics","A-101"],["12:00","Programming Lab","A-102"]]},
+    "ECE-A": {"Monday":[["09:00","Circuit Theory","B-101"],["10:00","Electronics Lab","A-201"],["12:00","Engineering Physics","B-101"]]}
+  }
+}

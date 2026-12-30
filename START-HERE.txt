@@ -1,0 +1,18 @@
+NAVORA — Unified Navigation & Campus Guide
+
+Open this folder in VS Code.
+
+Backend terminal:
+  cd backend
+  py -m venv venv
+  .\venv\Scripts\python.exe -m pip install -r requirements.txt
+  Copy-Item .env.example .env
+  .\venv\Scripts\python.exe app.py
+
+Frontend terminal (open a second terminal):
+  cd frontend
+  npm.cmd install
+  npm.cmd run dev
+
+Open http://localhost:5173/ and keep both terminals running.
+See README.md for feature details and limitations.
